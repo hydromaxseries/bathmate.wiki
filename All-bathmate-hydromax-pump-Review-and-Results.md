@@ -47,4 +47,4 @@ Number security lock: Lock your hardshell case to protect your privacy at all ti
 
 Detail product you can visit [hydromaxbathmate.co.uk](https://www.hydromaxbathmate.co.uk/) in online store.
 
-Aditional Website: [https://hydropumpsbathmate.com/](hydropumpsbathmate.com)
+Aditional Website: [hydropumpsbathmate.com](https://hydropumpsbathmate.com/)
