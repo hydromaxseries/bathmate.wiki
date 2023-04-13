@@ -45,4 +45,6 @@ Bathmate towel: A towel for drying your Xtreme and accessories after each sessio
 
 Number security lock: Lock your hardshell case to protect your privacy at all times.
 
-Detail product you can visit official Hydromax [Bathmate](http://www.hydromaxbathmate.co.uk/) Pump in online store.
+Detail product you can visit [hydromaxbathmate.co.uk](https://www.hydromaxbathmate.co.uk/) in online store.
+
+Aditional Website: [https://hydropumpsbathmate.com/](hydropumpsbathmate.com)
